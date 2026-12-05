@@ -686,7 +686,6 @@ sys._clear_internal_caches
 sys._clear_type_cache
 sys._debugmallocstats
 sys._dump_tracelets
-sys._is_immortal
 sys.activate_stack_trampoline
 sys.deactivate_stack_trampoline
 sys.getallocatedblocks
