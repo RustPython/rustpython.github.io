@@ -825,7 +825,7 @@ _zoneinfo.__file__
 #  not_implemented 17
 #  failed_to_import 4
 #  missing_items 83
-#  mismatched_items 1
+#  mismatched_items 0
 #  uncomparable_signatures 118
 #  mismatched_doc_items 43
 #  cpython_failed_imports 0
