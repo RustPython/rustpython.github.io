@@ -169,6 +169,19 @@ itertools.combinations_with_replacement.__sizeof__ (inherited)
 itertools.permutations.__sizeof__ (inherited)
 itertools.product.__sizeof__ (inherited)
 _json.__file__
+_json.make_encoder.default
+_json.make_encoder.encoder
+_json.make_encoder.indent
+_json.make_encoder.item_separator
+_json.make_encoder.key_separator
+_json.make_encoder.skipkeys
+_json.make_encoder.sort_keys
+_json.make_scanner.object_hook
+_json.make_scanner.object_pairs_hook
+_json.make_scanner.parse_constant
+_json.make_scanner.parse_float
+_json.make_scanner.parse_int
+_json.make_scanner.strict
 _locale._DATE_FMT
 _locale.bind_textdomain_codeset
 _locale.bindtextdomain
@@ -367,6 +380,12 @@ posix.writev
 _posixshmem.__file__
 _posixsubprocess.__file__
 pyexpat.EXPAT_VERSION
+pyexpat.XMLParserType.ErrorCode
+pyexpat.XMLParserType.GetInputContext
+pyexpat.XMLParserType.SetAllocTrackerActivationThreshold
+pyexpat.XMLParserType.SetAllocTrackerMaximumAmplification
+pyexpat.XMLParserType.SetBillionLaughsAttackProtectionActivationThreshold
+pyexpat.XMLParserType.SetBillionLaughsAttackProtectionMaximumAmplification
 pyexpat.__file__
 pyexpat.expat_CAPI
 pyexpat.features
@@ -825,9 +844,9 @@ _zoneinfo.__file__
 #  not_implemented 17
 #  failed_to_import 4
 #  missing_items 83
-#  mismatched_items 0
+#  mismatched_items 2
 #  uncomparable_signatures 118
-#  mismatched_doc_items 43
+#  mismatched_doc_items 44
 #  cpython_failed_imports 0
 #  cpython_builtin_signatures 40
 #  not_implementeds 0
