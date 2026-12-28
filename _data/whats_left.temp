@@ -347,7 +347,6 @@ posix.ctermid
 posix.eventfd
 posix.eventfd_read
 posix.eventfd_write
-posix.fdatasync
 posix.grantpt
 posix.lockf
 posix.major
