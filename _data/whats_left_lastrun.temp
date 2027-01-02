@@ -159,9 +159,6 @@ _interpreters.__file__
 _io.BufferedRandom._finalizing
 _io.BufferedReader._finalizing
 _io.BufferedWriter._finalizing
-_io.BytesIO.writelines (inherited)
-_io.FileIO.readall (inherited)
-_io.TextIOWrapper._finalizing
 _io._BytesIOBuffer
 io.UnsupportedOperation.__weakref__
 itertools.combinations.__sizeof__ (inherited)
@@ -707,11 +704,9 @@ sys._dump_tracelets
 sys.activate_stack_trampoline
 sys.deactivate_stack_trampoline
 sys.getallocatedblocks
-sys.getdlopenflags
 sys.getunicodeinternedsize
 sys.is_stack_trampoline_active
 sys.remote_exec
-sys.setdlopenflags
 syslog.LOG_FTP
 syslog.__file__
 termios.B14400

@@ -159,7 +159,6 @@ _interpreters.__file__
 _io.BufferedRandom._finalizing
 _io.BufferedReader._finalizing
 _io.BufferedWriter._finalizing
-_io._BytesIOBuffer
 io.UnsupportedOperation.__weakref__
 itertools.combinations.__sizeof__ (inherited)
 itertools.combinations_with_replacement.__sizeof__ (inherited)
@@ -265,7 +264,6 @@ os.ST_RELATIME
 os.ST_SYNCHRONOUS
 os.ST_WRITE
 os.TMP_MAX
-os.confstr_names
 os.stat_result.st_rdev
 os.statx_result
 _pickle.PickleError.__weakref__
@@ -338,8 +336,6 @@ posix._have_functions
 posix._inputhook
 posix._path_normpath
 posix._path_splitroot_ex
-posix.confstr
-posix.confstr_names
 posix.ctermid
 posix.eventfd
 posix.eventfd_read
@@ -350,8 +346,6 @@ posix.major
 posix.makedev
 posix.memfd_create
 posix.minor
-posix.posix_fadvise
-posix.posix_fallocate
 posix.posix_openpt
 posix.preadv
 posix.ptsname
